@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NANA PAGE</title>
+    <style>
+        .video-container {     /* container fills parent */     /* max width you want */
+             margin: 20px auto;     /* center horizontally */
+             border: 3px solid #333; /* border around video */
+             border-radius: 10px;   /* rounded corners */
+             overflow: hidden;      /* for rounded corners */
+             box-shadow: 0 4px 15px rgba(0,0,0,0.3); /* shadow */
+        }
+
+         .video-container video {           /* video fills container */
+             height: 580px;   
+             width: 1500px;       /* keep aspect ratio */      /* remove small bottom spacing */
+        }
+
+        p{
+            margin: 0px 200px;
+            margin-left: 552px;
+            font-size: 30px;
+        }
+        @media (min-width: 300px) and (max-width:1000px) {
+            .video-container video {           /* video fills container */
+             height: 600px;   
+             width: 1000px;       /* keep aspect ratio */      /* remove small bottom spacing */
+        }
+        .video-container {     /* container fills parent */     /* max width you want */
+             margin-top: 350px     /* center horizontally */
+        }
+        p{
+            font-size: 40px;
+            margin-left: 200px;
+        }
+        }
+    </style>
+</head>
+<body>
+  <div class="video-container">
+    <video controls>
+      <source src="nana.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+<p>
+    HAPPY BIRTHDAY LITHIKA
+</p>
+
+</body>
+</html>
